@@ -1,0 +1,172 @@
+{
+  "name": "Stenly Anime",
+  "badgeLabel": "STE",
+  "signingKey": "ebd47468470abe8af66c8a8cc28f26660b064d7c372a5ece1f1593b52c55d70c",
+  "contact": {
+    "website": "https://stenlysayd.github.io/extensions/anime/"
+  },
+  "extensionList": {
+    "extensions": [
+      {
+        "name": "AnimeIndo",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.animeindo",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.animeindo-v14.32.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.animeindo.png"
+        },
+        "extensionLib": "14",
+        "versionCode": "32",
+        "versionName": "14.32",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "2019695674801188380",
+            "name": "AnimeIndo",
+            "language": "id",
+            "homeUrl": "https://animeindo.skin"
+          }
+        ]
+      },
+      {
+        "name": "Kuramanime",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.kuramanime",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.kuramanime-v14.27.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.kuramanime.png"
+        },
+        "extensionLib": "14",
+        "versionCode": "27",
+        "versionName": "14.27",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "4677878836897500878",
+            "name": "Kuramanime",
+            "language": "id",
+            "homeUrl": "https://v20.kuramanime.ing"
+          }
+        ]
+      },
+      {
+        "name": "Kuronime",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.kuronime",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.kuronime-v14.13.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.kuronime.png"
+        },
+        "extensionLib": "14",
+        "versionCode": "13",
+        "versionName": "14.13",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "2083695115646974607",
+            "name": "Kuronime",
+            "language": "id",
+            "homeUrl": "https://tv1.kuronime.vip"
+          }
+        ]
+      },
+      {
+        "name": "NeoNime",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.neonime",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.neonime-v14.27.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.neonime.png"
+        },
+        "extensionLib": "14",
+        "versionCode": "27",
+        "versionName": "14.27",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "6698339357657312694",
+            "name": "NeoNime",
+            "language": "id",
+            "homeUrl": "https://neonime.ink"
+          }
+        ]
+      },
+      {
+        "name": "NimeGami",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.nimegami",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.nimegami-v14.7.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.nimegami.png"
+        },
+        "extensionLib": "14",
+        "versionCode": "7",
+        "versionName": "14.7",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "3947801646056600641",
+            "name": "NimeGami",
+            "language": "id",
+            "homeUrl": "https://nimegami.id"
+          }
+        ]
+      },
+      {
+        "name": "Oploverz",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.oploverz",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.oploverz-v16.29.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.oploverz.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "29",
+        "versionName": "16.29",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "2573103800968432770",
+            "name": "Oploverz",
+            "language": "id",
+            "homeUrl": "https://oploverz.site"
+          }
+        ]
+      },
+      {
+        "name": "OtakuDesu",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.otakudesu",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.otakudesu-v14.44.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.otakudesu.png"
+        },
+        "extensionLib": "14",
+        "versionCode": "44",
+        "versionName": "14.44",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "3428487071093013526",
+            "name": "OtakuDesu",
+            "language": "id",
+            "homeUrl": "https://otakudesu.blog"
+          }
+        ]
+      },
+      {
+        "name": "Samehadaku",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.samehadaku",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.samehadaku-v14.10.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.samehadaku.png"
+        },
+        "extensionLib": "14",
+        "versionCode": "10",
+        "versionName": "14.10",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "7446063017613536202",
+            "name": "Samehadaku",
+            "language": "id",
+            "homeUrl": "https://v2.samehadaku.how"
+          }
+        ]
+      }
+    ]
+  }
+}
