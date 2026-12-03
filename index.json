@@ -226,6 +226,26 @@
         ]
       },
       {
+        "name": "Nekopoi",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.nekopoi",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.nekopoi-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.nekopoi.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "7073589375897212735",
+            "name": "Nekopoi",
+            "language": "id",
+            "homeUrl": "https://nekopoi.care"
+          }
+        ]
+      },
+      {
         "name": "NeoNime",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.neonime",
         "resources": {
