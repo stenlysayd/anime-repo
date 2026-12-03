@@ -229,12 +229,12 @@
         "name": "Nekopoi",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.nekopoi",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.nekopoi-v16.1.apk",
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.nekopoi-v16.2.apk",
           "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.nekopoi.png"
         },
         "extensionLib": "16",
-        "versionCode": "1",
-        "versionName": "16.1",
+        "versionCode": "2",
+        "versionName": "16.2",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
