@@ -3,10 +3,129 @@
   "badgeLabel": "STE",
   "signingKey": "ebd47468470abe8af66c8a8cc28f26660b064d7c372a5ece1f1593b52c55d70c",
   "contact": {
-    "website": "https://stenlysayd.github.io/extensions/anime/"
+    "website": "https://stenlysayd.github.io/extensions/anime/",
+    "discord": ""
   },
   "extensionList": {
     "extensions": [
+      {
+        "name": "JavGG",
+        "packageName": "eu.kanade.tachiyomi.animeextension.all.javgg",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-all.javgg-v14.25.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.all.javgg.png"
+        },
+        "extensionLib": "14",
+        "versionCode": "25",
+        "versionName": "14.25",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "3378993382379910095",
+            "name": "JavGG",
+            "language": "all",
+            "homeUrl": "https://javgg.net"
+          }
+        ]
+      },
+      {
+        "name": "Movy",
+        "packageName": "eu.kanade.tachiyomi.animeextension.all.movy",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-all.movy-v16.4.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.all.movy.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "4",
+        "versionName": "16.4",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "8881276529694565186",
+            "name": "Movy",
+            "language": "all",
+            "homeUrl": "https://www.movy.sx"
+          }
+        ]
+      },
+      {
+        "name": "RouVideo",
+        "packageName": "eu.kanade.tachiyomi.animeextension.all.rouvideo",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-all.rouvideo-v14.18.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.all.rouvideo.png"
+        },
+        "extensionLib": "14",
+        "versionCode": "18",
+        "versionName": "14.18",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "7323052797979930552",
+            "name": "\u8089\u8996\u983b",
+            "language": "all",
+            "homeUrl": "https://rou.video/home"
+          },
+          {
+            "id": "6055459097979921364",
+            "name": "\u8089\u8996\u983b",
+            "language": "zh",
+            "homeUrl": "https://rou.video/home"
+          },
+          {
+            "id": "1757861758959207324",
+            "name": "\u8089\u8996\u983b",
+            "language": "en",
+            "homeUrl": "https://rou.video/home"
+          },
+          {
+            "id": "8210438569455151012",
+            "name": "\u8089\u8996\u983b",
+            "language": "vi",
+            "homeUrl": "https://rou.video/home"
+          }
+        ]
+      },
+      {
+        "name": "Xnxx",
+        "packageName": "eu.kanade.tachiyomi.animeextension.all.xnxx",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-all.xnxx-v14.5.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.all.xnxx.png"
+        },
+        "extensionLib": "14",
+        "versionCode": "5",
+        "versionName": "14.5",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "1853973586604481267",
+            "name": "Xnxx",
+            "language": "all",
+            "homeUrl": "https://www.xnxx.com"
+          }
+        ]
+      },
+      {
+        "name": "Rule34Video",
+        "packageName": "eu.kanade.tachiyomi.animeextension.en.rule34video",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-en.rule34video-v14.15.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.en.rule34video.png"
+        },
+        "extensionLib": "14",
+        "versionCode": "15",
+        "versionName": "14.15",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "9212790518101043860",
+            "name": "Rule34Video",
+            "language": "en",
+            "homeUrl": "https://rule34video.com"
+          }
+        ]
+      },
       {
         "name": "AnimeIndo",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.animeindo",
@@ -68,26 +187,6 @@
         ]
       },
       {
-        "name": "JavGG",
-        "packageName": "eu.kanade.tachiyomi.animeextension.all.javgg",
-        "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-all.javgg-v14.25.apk",
-          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.all.javgg.png"
-        },
-        "extensionLib": "14",
-        "versionCode": "25",
-        "versionName": "14.25",
-        "contentWarning": "CONTENT_WARNING_NSFW",
-        "sources": [
-          {
-            "id": "3378993382379910095",
-            "name": "JavGG",
-            "language": "all",
-            "homeUrl": "https://javgg.net"
-          }
-        ]
-      },
-      {
         "name": "Kuramanime",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.kuramanime",
         "resources": {
@@ -124,26 +223,6 @@
             "name": "Kuronime",
             "language": "id",
             "homeUrl": "https://tv1.kuronime.vip"
-          }
-        ]
-      },
-      {
-        "name": "Movy",
-        "packageName": "eu.kanade.tachiyomi.animeextension.all.movy",
-        "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-all.movy-v16.4.apk",
-          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.all.movy.png"
-        },
-        "extensionLib": "16",
-        "versionCode": "4",
-        "versionName": "16.4",
-        "contentWarning": "CONTENT_WARNING_NSFW",
-        "sources": [
-          {
-            "id": "8881276529694565186",
-            "name": "Movy",
-            "language": "all",
-            "homeUrl": "https://www.movy.sx"
           }
         ]
       },
@@ -208,7 +287,7 @@
         ]
       },
       {
-        "name": "NontonAnimeID",
+        "name": "Nontonanimeid",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.nontonanimeid",
         "resources": {
           "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.nontonanimeid-v16.1.apk",
@@ -228,7 +307,7 @@
         ]
       },
       {
-        "name": "NontonFilm",
+        "name": "Nontonfilm",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.nontonfilm",
         "resources": {
           "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.nontonfilm-v16.1.apk",
@@ -288,64 +367,6 @@
         ]
       },
       {
-        "name": "RouVideo",
-        "packageName": "eu.kanade.tachiyomi.animeextension.all.rouvideo",
-        "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-all.rouvideo-v14.18.apk",
-          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.all.rouvideo.png"
-        },
-        "extensionLib": "14",
-        "versionCode": "18",
-        "versionName": "14.18",
-        "contentWarning": "CONTENT_WARNING_NSFW",
-        "sources": [
-          {
-            "id": "7323052797979930552",
-            "name": "肉視頻",
-            "language": "all",
-            "homeUrl": "https://rou.video/home"
-          },
-          {
-            "id": "6055459097979921364",
-            "name": "肉視頻",
-            "language": "zh",
-            "homeUrl": "https://rou.video/home"
-          },
-          {
-            "id": "1757861758959207324",
-            "name": "肉視頻",
-            "language": "en",
-            "homeUrl": "https://rou.video/home"
-          },
-          {
-            "id": "8210438569455151012",
-            "name": "肉視頻",
-            "language": "vi",
-            "homeUrl": "https://rou.video/home"
-          }
-        ]
-      },
-      {
-        "name": "Rule34Video",
-        "packageName": "eu.kanade.tachiyomi.animeextension.en.rule34video",
-        "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-en.rule34video-v14.15.apk",
-          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.en.rule34video.png"
-        },
-        "extensionLib": "14",
-        "versionCode": "15",
-        "versionName": "14.15",
-        "contentWarning": "CONTENT_WARNING_NSFW",
-        "sources": [
-          {
-            "id": "9212790518101043860",
-            "name": "Rule34Video",
-            "language": "en",
-            "homeUrl": "https://rule34video.com"
-          }
-        ]
-      },
-      {
         "name": "Samehadaku",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.samehadaku",
         "resources": {
@@ -362,26 +383,6 @@
             "name": "Samehadaku",
             "language": "id",
             "homeUrl": "https://v2.samehadaku.how"
-          }
-        ]
-      },
-      {
-        "name": "Xnxx",
-        "packageName": "eu.kanade.tachiyomi.animeextension.all.xnxx",
-        "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-all.xnxx-v14.5.apk",
-          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.all.xnxx.png"
-        },
-        "extensionLib": "14",
-        "versionCode": "5",
-        "versionName": "14.5",
-        "contentWarning": "CONTENT_WARNING_NSFW",
-        "sources": [
-          {
-            "id": "1853973586604481267",
-            "name": "Xnxx",
-            "language": "all",
-            "homeUrl": "https://www.xnxx.com"
           }
         ]
       }
