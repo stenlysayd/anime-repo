@@ -107,6 +107,86 @@
         ]
       },
       {
+        "name": "Risto Hentai",
+        "packageName": "eu.kanade.tachiyomi.animeextension.ar.ristohentai",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-ar.ristohentai-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.ar.ristohentai.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": 4,
+        "sources": [
+          {
+            "id": "7953549153292437732",
+            "name": "Risto Hentai",
+            "language": "ar",
+            "homeUrl": "https://ristohentai.com"
+          }
+        ]
+      },
+      {
+        "name": "Jav Ass Lover",
+        "packageName": "eu.kanade.tachiyomi.animeextension.en.javasslove",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-en.javasslove-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.en.javasslove.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": 4,
+        "sources": [
+          {
+            "id": "5359477300700233849",
+            "name": "Jav Ass Lover",
+            "language": "en",
+            "homeUrl": "https://javass.love"
+          }
+        ]
+      },
+      {
+        "name": "JavRider",
+        "packageName": "eu.kanade.tachiyomi.animeextension.en.javrider",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-en.javrider-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.en.javrider.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": 4,
+        "sources": [
+          {
+            "id": "3554573569725371903",
+            "name": "JavRider",
+            "language": "en",
+            "homeUrl": "https://javrider.com"
+          }
+        ]
+      },
+      {
+        "name": "NSFWR34",
+        "packageName": "eu.kanade.tachiyomi.animeextension.en.nsfwr34",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-en.nsfwr34-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.en.nsfwr34.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": 4,
+        "sources": [
+          {
+            "id": "2124152996770265631",
+            "name": "NSFWR34",
+            "language": "en",
+            "homeUrl": "https://nsfwr34.com"
+          }
+        ]
+      },
+      {
         "name": "Rule34Video",
         "packageName": "eu.kanade.tachiyomi.animeextension.en.rule34video",
         "resources": {
@@ -123,6 +203,26 @@
             "name": "Rule34Video",
             "language": "en",
             "homeUrl": "https://rule34video.com"
+          }
+        ]
+      },
+      {
+        "name": "HentaiLA.tv",
+        "packageName": "eu.kanade.tachiyomi.animeextension.es.hentailatv",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-es.hentailatv-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.es.hentailatv.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": 4,
+        "sources": [
+          {
+            "id": "224048791756889901",
+            "name": "HentaiLA.tv",
+            "language": "es",
+            "homeUrl": "https://hentaila.tv"
           }
         ]
       },
