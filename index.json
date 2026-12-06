@@ -809,6 +809,63 @@
         ]
       },
       {
+        "name": "Bokepmov",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.bokepmov",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.bokepmov-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.bokepmov.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "1088290199",
+            "name": "Bokepmov",
+            "language": "id"
+          }
+        ]
+      },
+      {
+        "name": "Bokeptoket",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.bokeptoket",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.bokeptoket-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.bokeptoket.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "481012498",
+            "name": "Bokeptoket",
+            "language": "id"
+          }
+        ]
+      },
+      {
+        "name": "Dibokepindo",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.dibokepindo",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.dibokepindo-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.dibokepindo.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "1791598179",
+            "name": "Dibokepindo",
+            "language": "id"
+          }
+        ]
+      },
+      {
         "name": "Gomunime",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.gomunime",
         "resources": {
