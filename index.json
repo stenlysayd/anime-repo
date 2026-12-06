@@ -187,6 +187,25 @@
         ]
       },
       {
+        "name": "Fikfap",
+        "packageName": "eu.kanade.tachiyomi.animeextension.en.fikfap",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-en.fikfap-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.en.fikfap.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "2551624503",
+            "name": "Fikfap",
+            "language": "en"
+          }
+        ]
+      },
+      {
         "name": "FPO.xxx",
         "packageName": "eu.kanade.tachiyomi.animeextension.en.fpoxxx",
         "resources": {
@@ -243,6 +262,25 @@
             "name": "HentaiToon",
             "language": "en",
             "homeUrl": "https://hentaitoon.tv"
+          }
+        ]
+      },
+      {
+        "name": "Hotscope",
+        "packageName": "eu.kanade.tachiyomi.animeextension.en.hotscope",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-en.hotscope-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.en.hotscope.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "3255164111",
+            "name": "Hotscope",
+            "language": "en"
           }
         ]
       },
