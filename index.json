@@ -790,6 +790,25 @@
         ]
       },
       {
+        "name": "Bokepkamu",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.bokepkamu",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.bokepkamu-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.bokepkamu.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "1774355548",
+            "name": "Bokepkamu",
+            "language": "id"
+          }
+        ]
+      },
+      {
         "name": "Gomunime",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.gomunime",
         "resources": {
@@ -806,6 +825,25 @@
             "name": "Gomunime",
             "language": "id",
             "homeUrl": "https://gomunime.top"
+          }
+        ]
+      },
+      {
+        "name": "Ilovebokep",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.ilovebokep",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.ilovebokep-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.ilovebokep.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "1026261673",
+            "name": "Ilovebokep",
+            "language": "id"
           }
         ]
       },
