@@ -1105,6 +1105,25 @@
         ]
       },
       {
+        "name": "Tantehoy",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.tantehoy",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.tantehoy-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.tantehoy.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "3465898795",
+            "name": "Tantehoy",
+            "language": "id"
+          }
+        ]
+      },
+      {
         "name": "Hentai Legendado",
         "packageName": "eu.kanade.tachiyomi.animeextension.pt.hentailegendado",
         "resources": {
