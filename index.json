@@ -538,6 +538,25 @@
         ]
       },
       {
+        "name": "Txxx",
+        "packageName": "eu.kanade.tachiyomi.animeextension.en.txxx",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-en.txxx-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.en.txxx.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "1044009468",
+            "name": "Txxx",
+            "language": "en"
+          }
+        ]
+      },
+      {
         "name": "Watchmygf",
         "packageName": "eu.kanade.tachiyomi.animeextension.en.watchmygf",
         "resources": {
