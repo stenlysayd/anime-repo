@@ -1295,6 +1295,63 @@
         ]
       },
       {
+        "name": "Tempatbokep",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.tempatbokep",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.tempatbokep-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.tempatbokep.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "1081305030",
+            "name": "Tempatbokep",
+            "language": "id"
+          }
+        ]
+      },
+      {
+        "name": "Xbokep",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.xbokep",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.xbokep-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.xbokep.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "3529058633",
+            "name": "Xbokep",
+            "language": "id"
+          }
+        ]
+      },
+      {
+        "name": "Xgemoy",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.xgemoy",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.xgemoy-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.xgemoy.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "264873127",
+            "name": "Xgemoy",
+            "language": "id"
+          }
+        ]
+      },
+      {
         "name": "Hentai Legendado",
         "packageName": "eu.kanade.tachiyomi.animeextension.pt.hentailegendado",
         "resources": {
