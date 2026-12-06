@@ -1675,6 +1675,25 @@
             "language": "zh"
           }
         ]
+      },
+      {
+        "name": "Porntw",
+        "packageName": "eu.kanade.tachiyomi.animeextension.zh.porntw",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-zh.porntw-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.zh.porntw.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "3541858343",
+            "name": "Porntw",
+            "language": "zh"
+          }
+        ]
       }
     ]
   }
