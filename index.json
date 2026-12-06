@@ -1409,6 +1409,25 @@
         ]
       },
       {
+        "name": "Yobokep",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.yobokep",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.yobokep-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.yobokep.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "2991440435",
+            "name": "Yobokep",
+            "language": "id"
+          }
+        ]
+      },
+      {
         "name": "Hentaiworld",
         "packageName": "eu.kanade.tachiyomi.animeextension.ja.hentaiworld",
         "resources": {
