@@ -1485,6 +1485,44 @@
         ]
       },
       {
+        "name": "Javtiful",
+        "packageName": "eu.kanade.tachiyomi.animeextension.ja.javtiful",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-ja.javtiful-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.ja.javtiful.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "1735461395",
+            "name": "Javtiful",
+            "language": "ja"
+          }
+        ]
+      },
+      {
+        "name": "Onetwothreeav",
+        "packageName": "eu.kanade.tachiyomi.animeextension.ja.onetwothreeav",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-ja.onetwothreeav-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.ja.onetwothreeav.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "881657826",
+            "name": "Onetwothreeav",
+            "language": "ja"
+          }
+        ]
+      },
+      {
         "name": "Sexkbj",
         "packageName": "eu.kanade.tachiyomi.animeextension.ko.sexkbj",
         "resources": {
