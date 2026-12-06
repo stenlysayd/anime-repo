@@ -710,12 +710,12 @@
         "name": "BerBokep",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.berbokep",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.berbokep-v16.2.apk",
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.berbokep-v16.3.apk",
           "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.berbokep.png"
         },
         "extensionLib": "16",
-        "versionCode": "2",
-        "versionName": "16.2",
+        "versionCode": "3",
+        "versionName": "16.3",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -850,12 +850,12 @@
         "name": "BokepID",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.bokepid",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.bokepid-v16.2.apk",
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.bokepid-v16.3.apk",
           "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.bokepid.png"
         },
         "extensionLib": "16",
-        "versionCode": "2",
-        "versionName": "16.2",
+        "versionCode": "3",
+        "versionName": "16.3",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -910,12 +910,12 @@
         "name": "BokepMov",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.bokepmov",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.bokepmov-v16.2.apk",
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.bokepmov-v16.3.apk",
           "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.bokepmov.png"
         },
         "extensionLib": "16",
-        "versionCode": "2",
-        "versionName": "16.2",
+        "versionCode": "3",
+        "versionName": "16.3",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -950,12 +950,12 @@
         "name": "DiBokepIndo",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.dibokepindo",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.dibokepindo-v16.2.apk",
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.dibokepindo-v16.3.apk",
           "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.dibokepindo.png"
         },
         "extensionLib": "16",
-        "versionCode": "2",
-        "versionName": "16.2",
+        "versionCode": "3",
+        "versionName": "16.3",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -1050,12 +1050,12 @@
         "name": "KampusBokep",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.kampusbokep",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.kampusbokep-v16.2.apk",
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.kampusbokep-v16.3.apk",
           "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.kampusbokep.png"
         },
         "extensionLib": "16",
-        "versionCode": "2",
-        "versionName": "16.2",
+        "versionCode": "3",
+        "versionName": "16.3",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -1070,12 +1070,12 @@
         "name": "KeBokepAnku",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.kebokepanku",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.kebokepanku-v16.2.apk",
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.kebokepanku-v16.3.apk",
           "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.kebokepanku.png"
         },
         "extensionLib": "16",
-        "versionCode": "2",
-        "versionName": "16.2",
+        "versionCode": "3",
+        "versionName": "16.3",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -1370,12 +1370,12 @@
         "name": "PlayBokep",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.playbokep",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.playbokep-v16.2.apk",
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.playbokep-v16.3.apk",
           "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.playbokep.png"
         },
         "extensionLib": "16",
-        "versionCode": "2",
-        "versionName": "16.2",
+        "versionCode": "3",
+        "versionName": "16.3",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -1390,12 +1390,12 @@
         "name": "RuangBokep",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.ruangbokep",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.ruangbokep-v16.2.apk",
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.ruangbokep-v16.3.apk",
           "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.ruangbokep.png"
         },
         "extensionLib": "16",
-        "versionCode": "2",
-        "versionName": "16.2",
+        "versionCode": "3",
+        "versionName": "16.3",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -1470,12 +1470,12 @@
         "name": "TempatBokep",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.tempatbokep",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.tempatbokep-v16.2.apk",
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.tempatbokep-v16.3.apk",
           "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.tempatbokep.png"
         },
         "extensionLib": "16",
-        "versionCode": "2",
-        "versionName": "16.2",
+        "versionCode": "3",
+        "versionName": "16.3",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -1490,12 +1490,12 @@
         "name": "Xbokep",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.xbokep",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.xbokep-v16.2.apk",
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.xbokep-v16.3.apk",
           "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.xbokep.png"
         },
         "extensionLib": "16",
-        "versionCode": "2",
-        "versionName": "16.2",
+        "versionCode": "3",
+        "versionName": "16.3",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -1510,12 +1510,12 @@
         "name": "Xgemoy",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.xgemoy",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.xgemoy-v16.2.apk",
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.xgemoy-v16.3.apk",
           "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.xgemoy.png"
         },
         "extensionLib": "16",
-        "versionCode": "2",
-        "versionName": "16.2",
+        "versionCode": "3",
+        "versionName": "16.3",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -1530,12 +1530,12 @@
         "name": "YoBokep",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.yobokep",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.yobokep-v16.2.apk",
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.yobokep-v16.3.apk",
           "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.yobokep.png"
         },
         "extensionLib": "16",
-        "versionCode": "2",
-        "versionName": "16.2",
+        "versionCode": "3",
+        "versionName": "16.3",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
