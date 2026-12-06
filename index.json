@@ -1409,6 +1409,25 @@
         ]
       },
       {
+        "name": "Sexkbj",
+        "packageName": "eu.kanade.tachiyomi.animeextension.ko.sexkbj",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-ko.sexkbj-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.ko.sexkbj.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "2978038226",
+            "name": "Sexkbj",
+            "language": "ko"
+          }
+        ]
+      },
+      {
         "name": "Hentai Legendado",
         "packageName": "eu.kanade.tachiyomi.animeextension.pt.hentailegendado",
         "resources": {
@@ -1445,6 +1464,25 @@
             "name": "Hentail\u00e2ndia",
             "language": "pt",
             "homeUrl": "https://hentailandia.com.br"
+          }
+        ]
+      },
+      {
+        "name": "Pornogid",
+        "packageName": "eu.kanade.tachiyomi.animeextension.ru.pornogid",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-ru.pornogid-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.ru.pornogid.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "2545650738",
+            "name": "Pornogid",
+            "language": "ru"
           }
         ]
       },
