@@ -1506,6 +1506,25 @@
         ]
       },
       {
+        "name": "Avsubthai",
+        "packageName": "eu.kanade.tachiyomi.animeextension.th.avsubthai",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-th.avsubthai-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.th.avsubthai.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "896852480",
+            "name": "Avsubthai",
+            "language": "th"
+          }
+        ]
+      },
+      {
         "name": "Nineoneporny",
         "packageName": "eu.kanade.tachiyomi.animeextension.zh.nineoneporny",
         "resources": {
