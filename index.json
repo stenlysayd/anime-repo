@@ -1466,6 +1466,25 @@
         ]
       },
       {
+        "name": "Hentaiyes",
+        "packageName": "eu.kanade.tachiyomi.animeextension.ja.hentaiyes",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-ja.hentaiyes-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.ja.hentaiyes.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "1224260034",
+            "name": "Hentaiyes",
+            "language": "ja"
+          }
+        ]
+      },
+      {
         "name": "Sexkbj",
         "packageName": "eu.kanade.tachiyomi.animeextension.ko.sexkbj",
         "resources": {
