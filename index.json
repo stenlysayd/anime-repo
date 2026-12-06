@@ -676,6 +676,63 @@
         ]
       },
       {
+        "name": "Bokepgede",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.bokepgede",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.bokepgede-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.bokepgede.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "830160372",
+            "name": "Bokepgede",
+            "language": "id"
+          }
+        ]
+      },
+      {
+        "name": "Bokephdx",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.bokephdx",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.bokephdx-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.bokephdx.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "3876653911",
+            "name": "Bokephdx",
+            "language": "id"
+          }
+        ]
+      },
+      {
+        "name": "Bokephot",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.bokephot",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.bokephot-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.bokephot.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "877590909",
+            "name": "Bokephot",
+            "language": "id"
+          }
+        ]
+      },
+      {
         "name": "Gomunime",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.gomunime",
         "resources": {
