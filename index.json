@@ -930,12 +930,12 @@
         "name": "DiBokepIndo",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.dibokepindo",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.dibokepindo-v16.3.apk",
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.dibokepindo-v16.4.apk",
           "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.dibokepindo.png"
         },
         "extensionLib": "16",
-        "versionCode": "3",
-        "versionName": "16.3",
+        "versionCode": "4",
+        "versionName": "16.4",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -1030,12 +1030,12 @@
         "name": "KampusBokep",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.kampusbokep",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.kampusbokep-v16.3.apk",
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.kampusbokep-v16.4.apk",
           "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.kampusbokep.png"
         },
         "extensionLib": "16",
-        "versionCode": "3",
-        "versionName": "16.3",
+        "versionCode": "4",
+        "versionName": "16.4",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -1450,12 +1450,12 @@
         "name": "TempatBokep",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.tempatbokep",
         "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.tempatbokep-v16.3.apk",
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.tempatbokep-v16.4.apk",
           "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.tempatbokep.png"
         },
         "extensionLib": "16",
-        "versionCode": "3",
-        "versionName": "16.3",
+        "versionCode": "4",
+        "versionName": "16.4",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
