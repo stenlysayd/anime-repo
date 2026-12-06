@@ -519,6 +519,25 @@
         ]
       },
       {
+        "name": "Sxyprn",
+        "packageName": "eu.kanade.tachiyomi.animeextension.en.sxyprn",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-en.sxyprn-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.en.sxyprn.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "4044736344",
+            "name": "Sxyprn",
+            "language": "en"
+          }
+        ]
+      },
+      {
         "name": "Tube8",
         "packageName": "eu.kanade.tachiyomi.animeextension.en.tube8",
         "resources": {
