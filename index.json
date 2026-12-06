@@ -9,6 +9,25 @@
   "extensionList": {
     "extensions": [
       {
+        "name": "Cumlouder",
+        "packageName": "eu.kanade.tachiyomi.animeextension.all.cumlouder",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-all.cumlouder-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.all.cumlouder.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "3823367574",
+            "name": "Cumlouder",
+            "language": "all"
+          }
+        ]
+      },
+      {
         "name": "JavGG",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.javgg",
         "resources": {
