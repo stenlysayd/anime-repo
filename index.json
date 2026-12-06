@@ -18,7 +18,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "3823367574",
@@ -37,7 +37,7 @@
         "extensionLib": "14",
         "versionCode": "25",
         "versionName": "14.25",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "3378993382379910095",
@@ -57,7 +57,7 @@
         "extensionLib": "16",
         "versionCode": "4",
         "versionName": "16.4",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "8881276529694565186",
@@ -77,29 +77,29 @@
         "extensionLib": "14",
         "versionCode": "18",
         "versionName": "14.18",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "7323052797979930552",
-            "name": "\u8089\u8996\u983b",
+            "name": "肉視頻",
             "language": "all",
             "homeUrl": "https://rou.video/home"
           },
           {
             "id": "6055459097979921364",
-            "name": "\u8089\u8996\u983b",
+            "name": "肉視頻",
             "language": "zh",
             "homeUrl": "https://rou.video/home"
           },
           {
             "id": "1757861758959207324",
-            "name": "\u8089\u8996\u983b",
+            "name": "肉視頻",
             "language": "en",
             "homeUrl": "https://rou.video/home"
           },
           {
             "id": "8210438569455151012",
-            "name": "\u8089\u8996\u983b",
+            "name": "肉視頻",
             "language": "vi",
             "homeUrl": "https://rou.video/home"
           }
@@ -115,7 +115,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "2936242720",
@@ -134,7 +134,7 @@
         "extensionLib": "14",
         "versionCode": "5",
         "versionName": "14.5",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "1853973586604481267",
@@ -154,7 +154,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": 4,
+        "contentWarning": 3,
         "sources": [
           {
             "id": "7953549153292437732",
@@ -174,7 +174,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": 4,
+        "contentWarning": 3,
         "sources": [
           {
             "id": "8996921994648264353",
@@ -194,7 +194,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": 4,
+        "contentWarning": 3,
         "sources": [
           {
             "id": "6509116870336138134",
@@ -214,7 +214,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": 4,
+        "contentWarning": 3,
         "sources": [
           {
             "id": "1423980223894496292",
@@ -234,7 +234,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "2551624503",
@@ -253,7 +253,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": 4,
+        "contentWarning": 3,
         "sources": [
           {
             "id": "2639870488079795778",
@@ -273,7 +273,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": 4,
+        "contentWarning": 3,
         "sources": [
           {
             "id": "6550280751068815944",
@@ -293,7 +293,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": 4,
+        "contentWarning": 3,
         "sources": [
           {
             "id": "6491490843527728008",
@@ -313,7 +313,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "3255164111",
@@ -332,7 +332,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": 4,
+        "contentWarning": 3,
         "sources": [
           {
             "id": "5359477300700233849",
@@ -352,7 +352,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": 4,
+        "contentWarning": 3,
         "sources": [
           {
             "id": "3554573569725371903",
@@ -372,7 +372,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": 4,
+        "contentWarning": 3,
         "sources": [
           {
             "id": "6044278385577346130",
@@ -392,7 +392,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "1392187298",
@@ -411,7 +411,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "1712348182",
@@ -430,7 +430,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": 4,
+        "contentWarning": 3,
         "sources": [
           {
             "id": "2124152996770265631",
@@ -450,7 +450,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": 4,
+        "contentWarning": 3,
         "sources": [
           {
             "id": "348502795389716580",
@@ -470,7 +470,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "4098672855",
@@ -489,7 +489,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "4197512144",
@@ -508,7 +508,7 @@
         "extensionLib": "14",
         "versionCode": "15",
         "versionName": "14.15",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "9212790518101043860",
@@ -528,7 +528,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "4044736344",
@@ -547,7 +547,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "3155288242",
@@ -566,7 +566,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "1044009468",
@@ -585,7 +585,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "372423541",
@@ -604,7 +604,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "1234528694",
@@ -623,7 +623,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": 4,
+        "contentWarning": 3,
         "sources": [
           {
             "id": "224048791756889901",
@@ -643,7 +643,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": 4,
+        "contentWarning": 3,
         "sources": [
           {
             "id": "6700732254851494824",
@@ -663,7 +663,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": 4,
+        "contentWarning": 3,
         "sources": [
           {
             "id": "3231447540055951112",
@@ -683,7 +683,7 @@
         "extensionLib": "14",
         "versionCode": "32",
         "versionName": "14.32",
-        "contentWarning": "CONTENT_WARNING_SAFE",
+        "contentWarning": 1,
         "sources": [
           {
             "id": "2019695674801188380",
@@ -703,7 +703,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "1572486494",
@@ -722,7 +722,7 @@
         "extensionLib": "16",
         "versionCode": "3",
         "versionName": "16.3",
-        "contentWarning": "CONTENT_WARNING_MIXED",
+        "contentWarning": 2,
         "sources": [
           {
             "id": "8834277414858152252",
@@ -742,7 +742,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "1705939387",
@@ -761,7 +761,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "2012754740",
@@ -780,7 +780,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "830160372",
@@ -799,7 +799,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "3876653911",
@@ -818,7 +818,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "877590909",
@@ -837,7 +837,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "2195076278",
@@ -856,7 +856,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "1774355548",
@@ -875,7 +875,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "1088290199",
@@ -894,7 +894,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "481012498",
@@ -913,7 +913,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "1791598179",
@@ -932,7 +932,7 @@
         "extensionLib": "16",
         "versionCode": "3",
         "versionName": "16.3",
-        "contentWarning": "CONTENT_WARNING_MIXED",
+        "contentWarning": 2,
         "sources": [
           {
             "id": "9134189807506912538",
@@ -952,7 +952,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "1937326765",
@@ -971,7 +971,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "1026261673",
@@ -990,7 +990,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "2625983229",
@@ -1009,7 +1009,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "3402993052",
@@ -1028,7 +1028,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "1686028988",
@@ -1047,7 +1047,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "3190478549",
@@ -1066,7 +1066,7 @@
         "extensionLib": "14",
         "versionCode": "27",
         "versionName": "14.27",
-        "contentWarning": "CONTENT_WARNING_SAFE",
+        "contentWarning": 1,
         "sources": [
           {
             "id": "4677878836897500878",
@@ -1086,7 +1086,7 @@
         "extensionLib": "14",
         "versionCode": "13",
         "versionName": "14.13",
-        "contentWarning": "CONTENT_WARNING_SAFE",
+        "contentWarning": 1,
         "sources": [
           {
             "id": "2083695115646974607",
@@ -1106,7 +1106,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "163188386",
@@ -1125,7 +1125,7 @@
         "extensionLib": "16",
         "versionCode": "2",
         "versionName": "16.2",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "7073589375897212735",
@@ -1145,7 +1145,7 @@
         "extensionLib": "14",
         "versionCode": "27",
         "versionName": "14.27",
-        "contentWarning": "CONTENT_WARNING_SAFE",
+        "contentWarning": 1,
         "sources": [
           {
             "id": "6698339357657312694",
@@ -1165,7 +1165,7 @@
         "extensionLib": "14",
         "versionCode": "7",
         "versionName": "14.7",
-        "contentWarning": "CONTENT_WARNING_SAFE",
+        "contentWarning": 1,
         "sources": [
           {
             "id": "3947801646056600641",
@@ -1185,7 +1185,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_SAFE",
+        "contentWarning": 1,
         "sources": [
           {
             "id": "6908590296357770447",
@@ -1205,7 +1205,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_SAFE",
+        "contentWarning": 1,
         "sources": [
           {
             "id": "2319049328728405585",
@@ -1225,7 +1225,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "488107310",
@@ -1244,7 +1244,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "3290692183",
@@ -1263,7 +1263,7 @@
         "extensionLib": "16",
         "versionCode": "29",
         "versionName": "16.29",
-        "contentWarning": "CONTENT_WARNING_SAFE",
+        "contentWarning": 1,
         "sources": [
           {
             "id": "2573103800968432770",
@@ -1283,7 +1283,7 @@
         "extensionLib": "14",
         "versionCode": "47",
         "versionName": "14.47",
-        "contentWarning": "CONTENT_WARNING_SAFE",
+        "contentWarning": 1,
         "sources": [
           {
             "id": "3428487071093013526",
@@ -1303,7 +1303,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "3426319701",
@@ -1322,7 +1322,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "3547075531",
@@ -1341,7 +1341,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "2595538657",
@@ -1360,7 +1360,7 @@
         "extensionLib": "14",
         "versionCode": "12",
         "versionName": "14.12",
-        "contentWarning": "CONTENT_WARNING_SAFE",
+        "contentWarning": 1,
         "sources": [
           {
             "id": "7446063017613536202",
@@ -1380,7 +1380,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "3230177640",
@@ -1399,7 +1399,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "3465898795",
@@ -1418,7 +1418,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "1081305030",
@@ -1437,7 +1437,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "3529058633",
@@ -1456,7 +1456,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "264873127",
@@ -1475,7 +1475,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "2991440435",
@@ -1494,7 +1494,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "14962453",
@@ -1513,7 +1513,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "3639974633",
@@ -1532,7 +1532,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "1224260034",
@@ -1551,7 +1551,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "1735461395",
@@ -1570,7 +1570,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "881657826",
@@ -1589,7 +1589,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "3480596660",
@@ -1608,7 +1608,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "2978038226",
@@ -1627,7 +1627,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": 4,
+        "contentWarning": 3,
         "sources": [
           {
             "id": "6445036921738177598",
@@ -1647,11 +1647,11 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "8686853580045638506",
-            "name": "Hentail\u00e2ndia",
+            "name": "Hentailândia",
             "language": "pt",
             "homeUrl": "https://hentailandia.com.br"
           }
@@ -1667,7 +1667,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "2545650738",
@@ -1686,7 +1686,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "896852480",
@@ -1705,7 +1705,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "3544615536",
@@ -1724,7 +1724,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "3171880619",
@@ -1743,7 +1743,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "contentWarning": 3,
         "sources": [
           {
             "id": "3541858343",
