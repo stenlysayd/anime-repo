@@ -423,6 +423,25 @@
         ]
       },
       {
+        "name": "Pornobrasil",
+        "packageName": "eu.kanade.tachiyomi.animeextension.en.pornobrasil",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-en.pornobrasil-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.en.pornobrasil.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "4098672855",
+            "name": "Pornobrasil",
+            "language": "en"
+          }
+        ]
+      },
+      {
         "name": "Porntrex",
         "packageName": "eu.kanade.tachiyomi.animeextension.en.porntrex",
         "resources": {
