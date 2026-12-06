@@ -481,6 +481,25 @@
         ]
       },
       {
+        "name": "Watchmygf",
+        "packageName": "eu.kanade.tachiyomi.animeextension.en.watchmygf",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-en.watchmygf-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.en.watchmygf.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "372423541",
+            "name": "Watchmygf",
+            "language": "en"
+          }
+        ]
+      },
+      {
         "name": "HentaiLA.tv",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.hentailatv",
         "resources": {
