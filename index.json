@@ -676,6 +676,44 @@
         ]
       },
       {
+        "name": "Bokepboxid",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.bokepboxid",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.bokepboxid-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.bokepboxid.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "1705939387",
+            "name": "Bokepboxid",
+            "language": "id"
+          }
+        ]
+      },
+      {
+        "name": "Bokepcewek",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.bokepcewek",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.bokepcewek-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.bokepcewek.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "2012754740",
+            "name": "Bokepcewek",
+            "language": "id"
+          }
+        ]
+      },
+      {
         "name": "Bokepgede",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.bokepgede",
         "resources": {
@@ -728,6 +766,25 @@
           {
             "id": "877590909",
             "name": "Bokephot",
+            "language": "id"
+          }
+        ]
+      },
+      {
+        "name": "Bokepid",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.bokepid",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.bokepid-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.bokepid.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "2195076278",
+            "name": "Bokepid",
             "language": "id"
           }
         ]
