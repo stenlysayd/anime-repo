@@ -905,6 +905,25 @@
         ]
       },
       {
+        "name": "Hentaicop",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.hentaicop",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.hentaicop-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.hentaicop.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "1937326765",
+            "name": "Hentaicop",
+            "language": "id"
+          }
+        ]
+      },
+      {
         "name": "Ilovebokep",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.ilovebokep",
         "resources": {
@@ -1136,6 +1155,25 @@
             "name": "NontonFilm",
             "language": "id",
             "homeUrl": "https://nontonfilm.id"
+          }
+        ]
+      },
+      {
+        "name": "Nontonhentai",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.nontonhentai",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.nontonhentai-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.nontonhentai.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "488107310",
+            "name": "Nontonhentai",
+            "language": "id"
           }
         ]
       },
