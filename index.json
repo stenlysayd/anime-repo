@@ -345,6 +345,44 @@
         ]
       },
       {
+        "name": "Multporn",
+        "packageName": "eu.kanade.tachiyomi.animeextension.en.multporn",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-en.multporn-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.en.multporn.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "1392187298",
+            "name": "Multporn",
+            "language": "en"
+          }
+        ]
+      },
+      {
+        "name": "Mylust",
+        "packageName": "eu.kanade.tachiyomi.animeextension.en.mylust",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-en.mylust-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.en.mylust.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "1712348182",
+            "name": "Mylust",
+            "language": "en"
+          }
+        ]
+      },
+      {
         "name": "NSFWR34",
         "packageName": "eu.kanade.tachiyomi.animeextension.en.nsfwr34",
         "resources": {
