@@ -656,6 +656,25 @@
         ]
       },
       {
+        "name": "Berbokep",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.berbokep",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.berbokep-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.berbokep.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "1572486494",
+            "name": "Berbokep",
+            "language": "id"
+          }
+        ]
+      },
+      {
         "name": "Bilibili",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.bilibili",
         "resources": {
@@ -1199,6 +1218,25 @@
         ]
       },
       {
+        "name": "Ruangbokep",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.ruangbokep",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.ruangbokep-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.ruangbokep.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "2595538657",
+            "name": "Ruangbokep",
+            "language": "id"
+          }
+        ]
+      },
+      {
         "name": "Samehadaku",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.samehadaku",
         "resources": {
@@ -1215,6 +1253,25 @@
             "name": "Samehadaku",
             "language": "id",
             "homeUrl": "https://v2.samehadaku.how"
+          }
+        ]
+      },
+      {
+        "name": "Situsbokep",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.situsbokep",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.situsbokep-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.situsbokep.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "3230177640",
+            "name": "Situsbokep",
+            "language": "id"
           }
         ]
       },
