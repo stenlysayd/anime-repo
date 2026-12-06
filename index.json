@@ -423,6 +423,25 @@
         ]
       },
       {
+        "name": "Porntrex",
+        "packageName": "eu.kanade.tachiyomi.animeextension.en.porntrex",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-en.porntrex-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.en.porntrex.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "4197512144",
+            "name": "Porntrex",
+            "language": "en"
+          }
+        ]
+      },
+      {
         "name": "Rule34Video",
         "packageName": "eu.kanade.tachiyomi.animeextension.en.rule34video",
         "resources": {
