@@ -905,6 +905,63 @@
         ]
       },
       {
+        "name": "Kampusbokep",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.kampusbokep",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.kampusbokep-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.kampusbokep.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "3402993052",
+            "name": "Kampusbokep",
+            "language": "id"
+          }
+        ]
+      },
+      {
+        "name": "Kebokepanku",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.kebokepanku",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.kebokepanku-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.kebokepanku.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "1686028988",
+            "name": "Kebokepanku",
+            "language": "id"
+          }
+        ]
+      },
+      {
+        "name": "Klikbokep",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.klikbokep",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.klikbokep-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.klikbokep.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "3190478549",
+            "name": "Klikbokep",
+            "language": "id"
+          }
+        ]
+      },
+      {
         "name": "Kuramanime",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.kuramanime",
         "resources": {
