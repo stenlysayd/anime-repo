@@ -896,6 +896,25 @@
             "homeUrl": "https://hentailandia.com.br"
           }
         ]
+      },
+      {
+        "name": "Nineoneporny",
+        "packageName": "eu.kanade.tachiyomi.animeextension.zh.nineoneporny",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-zh.nineoneporny-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.zh.nineoneporny.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "3544615536",
+            "name": "Nineoneporny",
+            "language": "zh"
+          }
+        ]
       }
     ]
   }
