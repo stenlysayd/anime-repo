@@ -1002,6 +1002,25 @@
         ]
       },
       {
+        "name": "Lingbokep",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.lingbokep",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.lingbokep-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.lingbokep.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "163188386",
+            "name": "Lingbokep",
+            "language": "id"
+          }
+        ]
+      },
+      {
         "name": "Nekopoi",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.nekopoi",
         "resources": {
@@ -1138,6 +1157,44 @@
             "name": "OtakuDesu",
             "language": "id",
             "homeUrl": "https://otakudesu.blog"
+          }
+        ]
+      },
+      {
+        "name": "Pasarbokep",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.pasarbokep",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.pasarbokep-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.pasarbokep.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "3426319701",
+            "name": "Pasarbokep",
+            "language": "id"
+          }
+        ]
+      },
+      {
+        "name": "Playbokep",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.playbokep",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.playbokep-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.playbokep.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "3547075531",
+            "name": "Playbokep",
+            "language": "id"
           }
         ]
       },
