@@ -1178,6 +1178,25 @@
         ]
       },
       {
+        "name": "Nontonhentaiorg",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.nontonhentaiorg",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.nontonhentaiorg-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.nontonhentaiorg.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "3290692183",
+            "name": "Nontonhentaiorg",
+            "language": "id"
+          }
+        ]
+      },
+      {
         "name": "Oploverz",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.oploverz",
         "resources": {
