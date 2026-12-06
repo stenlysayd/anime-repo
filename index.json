@@ -707,7 +707,7 @@
         ]
       },
       {
-        "name": "Hentail\u00e2ndia",
+        "name": "Hentalandia",
         "packageName": "eu.kanade.tachiyomi.animeextension.pt.hentalandia",
         "resources": {
           "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-pt.hentalandia-v16.1.apk",
@@ -716,7 +716,7 @@
         "extensionLib": "16",
         "versionCode": "1",
         "versionName": "16.1",
-        "contentWarning": 4,
+        "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
             "id": "8686853580045638506",
