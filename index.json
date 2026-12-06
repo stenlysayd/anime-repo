@@ -127,6 +127,126 @@
         ]
       },
       {
+        "name": "DaftSex",
+        "packageName": "eu.kanade.tachiyomi.animeextension.en.daftsex",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-en.daftsex-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.en.daftsex.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": 4,
+        "sources": [
+          {
+            "id": "8996921994648264353",
+            "name": "DaftSex",
+            "language": "en",
+            "homeUrl": "https://daftsex.biz"
+          }
+        ]
+      },
+      {
+        "name": "Eporner",
+        "packageName": "eu.kanade.tachiyomi.animeextension.en.eporner",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-en.eporner-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.en.eporner.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": 4,
+        "sources": [
+          {
+            "id": "6509116870336138134",
+            "name": "Eporner",
+            "language": "en",
+            "homeUrl": "https://www.eporner.com"
+          }
+        ]
+      },
+      {
+        "name": "EroMe",
+        "packageName": "eu.kanade.tachiyomi.animeextension.en.erome",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-en.erome-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.en.erome.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": 4,
+        "sources": [
+          {
+            "id": "1423980223894496292",
+            "name": "EroMe",
+            "language": "en",
+            "homeUrl": "https://www.erome.com"
+          }
+        ]
+      },
+      {
+        "name": "FPO.xxx",
+        "packageName": "eu.kanade.tachiyomi.animeextension.en.fpoxxx",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-en.fpoxxx-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.en.fpoxxx.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": 4,
+        "sources": [
+          {
+            "id": "2639870488079795778",
+            "name": "FPO.xxx",
+            "language": "en",
+            "homeUrl": "https://www.fpo.xxx"
+          }
+        ]
+      },
+      {
+        "name": "Hentai Ocean",
+        "packageName": "eu.kanade.tachiyomi.animeextension.en.hentaiocean",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-en.hentaiocean-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.en.hentaiocean.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": 4,
+        "sources": [
+          {
+            "id": "6550280751068815944",
+            "name": "Hentai Ocean",
+            "language": "en",
+            "homeUrl": "https://hentaiocean.com"
+          }
+        ]
+      },
+      {
+        "name": "HentaiToon",
+        "packageName": "eu.kanade.tachiyomi.animeextension.en.hentaitoon",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-en.hentaitoon-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.en.hentaitoon.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": 4,
+        "sources": [
+          {
+            "id": "6491490843527728008",
+            "name": "HentaiToon",
+            "language": "en",
+            "homeUrl": "https://hentaitoon.tv"
+          }
+        ]
+      },
+      {
         "name": "Jav Ass Lover",
         "packageName": "eu.kanade.tachiyomi.animeextension.en.javasslove",
         "resources": {
@@ -167,6 +287,26 @@
         ]
       },
       {
+        "name": "JavTrailers",
+        "packageName": "eu.kanade.tachiyomi.animeextension.en.javtrailers",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-en.javtrailers-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.en.javtrailers.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": 4,
+        "sources": [
+          {
+            "id": "6044278385577346130",
+            "name": "JavTrailers",
+            "language": "en",
+            "homeUrl": "https://javtrailers.com"
+          }
+        ]
+      },
+      {
         "name": "NSFWR34",
         "packageName": "eu.kanade.tachiyomi.animeextension.en.nsfwr34",
         "resources": {
@@ -183,6 +323,26 @@
             "name": "NSFWR34",
             "language": "en",
             "homeUrl": "https://nsfwr34.com"
+          }
+        ]
+      },
+      {
+        "name": "PlayVids",
+        "packageName": "eu.kanade.tachiyomi.animeextension.en.playvids",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-en.playvids-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.en.playvids.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": 4,
+        "sources": [
+          {
+            "id": "348502795389716580",
+            "name": "PlayVids",
+            "language": "en",
+            "homeUrl": "https://www.playvids.com"
           }
         ]
       },
@@ -223,6 +383,46 @@
             "name": "HentaiLA.tv",
             "language": "es",
             "homeUrl": "https://hentaila.tv"
+          }
+        ]
+      },
+      {
+        "name": "HentaiRD",
+        "packageName": "eu.kanade.tachiyomi.animeextension.es.hentaird",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-es.hentaird-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.es.hentaird.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": 4,
+        "sources": [
+          {
+            "id": "6700732254851494824",
+            "name": "HentaiRD",
+            "language": "es",
+            "homeUrl": "https://hentaird.tv"
+          }
+        ]
+      },
+      {
+        "name": "VerHentai",
+        "packageName": "eu.kanade.tachiyomi.animeextension.es.verhentai",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-es.verhentai-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.es.verhentai.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": 4,
+        "sources": [
+          {
+            "id": "3231447540055951112",
+            "name": "VerHentai",
+            "language": "es",
+            "homeUrl": "https://ver-hentai.online"
           }
         ]
       },
@@ -483,6 +683,46 @@
             "name": "Samehadaku",
             "language": "id",
             "homeUrl": "https://v2.samehadaku.how"
+          }
+        ]
+      },
+      {
+        "name": "Hentai Legendado",
+        "packageName": "eu.kanade.tachiyomi.animeextension.pt.hentailegendado",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-pt.hentailegendado-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.pt.hentailegendado.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": 4,
+        "sources": [
+          {
+            "id": "6445036921738177598",
+            "name": "Hentai Legendado",
+            "language": "pt",
+            "homeUrl": "https://hentailegendado.com"
+          }
+        ]
+      },
+      {
+        "name": "Hentail\u00e2ndia",
+        "packageName": "eu.kanade.tachiyomi.animeextension.pt.hentalandia",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-pt.hentalandia-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.pt.hentalandia.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": 4,
+        "sources": [
+          {
+            "id": "8686853580045638506",
+            "name": "Hentail\u00e2ndia",
+            "language": "pt",
+            "homeUrl": "https://hentailandia.com.br"
           }
         ]
       }
