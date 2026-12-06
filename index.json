@@ -847,26 +847,6 @@
         ]
       },
       {
-        "name": "BokepID",
-        "packageName": "eu.kanade.tachiyomi.animeextension.id.bokepid",
-        "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.bokepid-v16.3.apk",
-          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.bokepid.png"
-        },
-        "extensionLib": "16",
-        "versionCode": "3",
-        "versionName": "16.3",
-        "contentWarning": "CONTENT_WARNING_NSFW",
-        "sources": [
-          {
-            "id": "1066058170921434567",
-            "name": "BokepID",
-            "language": "id",
-            "homeUrl": "https://bokepid.club"
-          }
-        ]
-      },
-      {
         "name": "BokepIndo13",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.bokepindo13",
         "resources": {
@@ -1483,26 +1463,6 @@
             "name": "TempatBokep",
             "language": "id",
             "homeUrl": "https://tempatbokep.com"
-          }
-        ]
-      },
-      {
-        "name": "Xbokep",
-        "packageName": "eu.kanade.tachiyomi.animeextension.id.xbokep",
-        "resources": {
-          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.xbokep-v16.3.apk",
-          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.xbokep.png"
-        },
-        "extensionLib": "16",
-        "versionCode": "3",
-        "versionName": "16.3",
-        "contentWarning": "CONTENT_WARNING_NSFW",
-        "sources": [
-          {
-            "id": "2705041172537402446",
-            "name": "Xbokep",
-            "language": "id",
-            "homeUrl": "https://xbokep.cam"
           }
         ]
       },
