@@ -500,6 +500,25 @@
         ]
       },
       {
+        "name": "Youramateurporn",
+        "packageName": "eu.kanade.tachiyomi.animeextension.en.youramateurporn",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-en.youramateurporn-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.en.youramateurporn.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "1234528694",
+            "name": "Youramateurporn",
+            "language": "en"
+          }
+        ]
+      },
+      {
         "name": "HentaiLA.tv",
         "packageName": "eu.kanade.tachiyomi.animeextension.es.hentailatv",
         "resources": {
