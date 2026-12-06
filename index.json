@@ -106,6 +106,25 @@
         ]
       },
       {
+        "name": "Sexporno",
+        "packageName": "eu.kanade.tachiyomi.animeextension.all.sexporno",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-all.sexporno-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.all.sexporno.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "2936242720",
+            "name": "Sexporno",
+            "language": "all"
+          }
+        ]
+      },
+      {
         "name": "Xnxx",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.xnxx",
         "resources": {
