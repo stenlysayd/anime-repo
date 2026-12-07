@@ -967,6 +967,26 @@
         ]
       },
       {
+        "name": "Bingbokep",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.bingbokep",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.bingbokep-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.bingbokep.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "9093007167148020711",
+            "name": "BingBokep",
+            "language": "id",
+            "homeUrl": "https://bingbokep.com"
+          }
+        ]
+      },
+      {
         "name": "Bokepboxid",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.bokepboxid",
         "resources": {
