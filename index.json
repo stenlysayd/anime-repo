@@ -667,6 +667,26 @@
         ]
       },
       {
+        "name": "Xhamster",
+        "packageName": "eu.kanade.tachiyomi.animeextension.en.xhamster",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-en.xhamster-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.en.xhamster.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "3805993004727843738",
+            "name": "xHamster",
+            "language": "en",
+            "homeUrl": "https://xhamster.com"
+          }
+        ]
+      },
+      {
         "name": "Youramateurporn",
         "packageName": "eu.kanade.tachiyomi.animeextension.en.youramateurporn",
         "resources": {
