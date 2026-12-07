@@ -1167,6 +1167,26 @@
         ]
       },
       {
+        "name": "Bokepi",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.bokepi",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.bokepi-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.bokepi.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "8969021995383519108",
+            "name": "Bokepi",
+            "language": "id",
+            "homeUrl": "https://bokepi.com"
+          }
+        ]
+      },
+      {
         "name": "BokepIndo13",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.bokepindo13",
         "resources": {
