@@ -527,6 +527,26 @@
         ]
       },
       {
+        "name": "Redgifs",
+        "packageName": "eu.kanade.tachiyomi.animeextension.en.redgifs",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-en.redgifs-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.en.redgifs.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "5973294120106166111",
+            "name": "RedGIFs",
+            "language": "en",
+            "homeUrl": "https://www.redgifs.com"
+          }
+        ]
+      },
+      {
         "name": "Rule34Video",
         "packageName": "eu.kanade.tachiyomi.animeextension.en.rule34video",
         "resources": {
