@@ -69,6 +69,26 @@
         ]
       },
       {
+        "name": "Pornovore",
+        "packageName": "eu.kanade.tachiyomi.animeextension.all.pornovore",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-all.pornovore-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.all.pornovore.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "6997628003550267437",
+            "name": "Pornovore",
+            "language": "all",
+            "homeUrl": "https://pornovore.fr"
+          }
+        ]
+      },
+      {
         "name": "RouVideo",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.rouvideo",
         "resources": {
