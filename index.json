@@ -587,6 +587,26 @@
         ]
       },
       {
+        "name": "Thumbzilla",
+        "packageName": "eu.kanade.tachiyomi.animeextension.en.thumbzilla",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-en.thumbzilla-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.en.thumbzilla.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "7850010647791510024",
+            "name": "Thumbzilla",
+            "language": "en",
+            "homeUrl": "https://www.thumbzilla.com"
+          }
+        ]
+      },
+      {
         "name": "Tube8",
         "packageName": "eu.kanade.tachiyomi.animeextension.en.tube8",
         "resources": {
