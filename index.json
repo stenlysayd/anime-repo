@@ -467,6 +467,26 @@
         ]
       },
       {
+        "name": "Pornkai",
+        "packageName": "eu.kanade.tachiyomi.animeextension.en.pornkai",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-en.pornkai-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.en.pornkai.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "4940890102428702156",
+            "name": "PornKai",
+            "language": "en",
+            "homeUrl": "https://pornkai.com"
+          }
+        ]
+      },
+      {
         "name": "Pornobrasil",
         "packageName": "eu.kanade.tachiyomi.animeextension.en.pornobrasil",
         "resources": {
