@@ -1467,6 +1467,26 @@
         ]
       },
       {
+        "name": "Webokep",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.webokep",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.webokep-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.webokep.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "3418869537697515651",
+            "name": "Webokep",
+            "language": "id",
+            "homeUrl": "https://webokep.com"
+          }
+        ]
+      },
+      {
         "name": "Xgemoy",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.xgemoy",
         "resources": {
