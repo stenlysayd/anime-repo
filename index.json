@@ -987,6 +987,26 @@
         ]
       },
       {
+        "name": "Bokep",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.bokep",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.bokep-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.bokep.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "5393722519688003069",
+            "name": "BokepWatch",
+            "language": "id",
+            "homeUrl": "https://bokep.watch"
+          }
+        ]
+      },
+      {
         "name": "Bokepboxid",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.bokepboxid",
         "resources": {
