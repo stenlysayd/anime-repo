@@ -1027,6 +1027,26 @@
         ]
       },
       {
+        "name": "Bokepbarat",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.bokepbarat",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.bokepbarat-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.bokepbarat.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "3518149156306860385",
+            "name": "BokepBarat",
+            "language": "id",
+            "homeUrl": "https://bokepbarat.cc"
+          }
+        ]
+      },
+      {
         "name": "Bokepboxid",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.bokepboxid",
         "resources": {
