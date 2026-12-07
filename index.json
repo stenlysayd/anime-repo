@@ -1087,6 +1087,26 @@
         ]
       },
       {
+        "name": "Bokepcuy",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.bokepcuy",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.bokepcuy-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.bokepcuy.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "8312972477177506082",
+            "name": "BokepCUY",
+            "language": "id",
+            "homeUrl": "https://bokepcuys.xyz"
+          }
+        ]
+      },
+      {
         "name": "Bokepgede",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.bokepgede",
         "resources": {
