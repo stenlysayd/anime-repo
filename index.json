@@ -907,6 +907,26 @@
         ]
       },
       {
+        "name": "Areabokep",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.areabokep",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.areabokep-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.areabokep.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "4368160522738279888",
+            "name": "AreaBokep",
+            "language": "id",
+            "homeUrl": "https://www.areabokep.com"
+          }
+        ]
+      },
+      {
         "name": "BerBokep",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.berbokep",
         "resources": {
