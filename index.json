@@ -867,6 +867,26 @@
         ]
       },
       {
+        "name": "Aikidocity",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.aikidocity",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.aikidocity-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.aikidocity.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "807900484249943413",
+            "name": "AikidoCity",
+            "language": "id",
+            "homeUrl": "https://www.aikidocity.com"
+          }
+        ]
+      },
+      {
         "name": "AnimeIndo",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.animeindo",
         "resources": {
