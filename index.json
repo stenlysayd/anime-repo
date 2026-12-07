@@ -1007,6 +1007,26 @@
         ]
       },
       {
+        "name": "Bokep31",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.bokep31",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.bokep31-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.bokep31.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "8522433118862230122",
+            "name": "Bokep31",
+            "language": "id",
+            "homeUrl": "https://bokep31.study"
+          }
+        ]
+      },
+      {
         "name": "Bokepboxid",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.bokepboxid",
         "resources": {
