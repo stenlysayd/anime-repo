@@ -807,6 +807,26 @@
         ]
       },
       {
+        "name": "Kantotin",
+        "packageName": "eu.kanade.tachiyomi.animeextension.fil.kantotin",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-fil.kantotin-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.fil.kantotin.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "2785314282428692218",
+            "name": "Kantotin",
+            "language": "fil",
+            "homeUrl": "https://kantotin.com"
+          }
+        ]
+      },
+      {
         "name": "AnimeIndo",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.animeindo",
         "resources": {
