@@ -827,6 +827,26 @@
         ]
       },
       {
+        "name": "Pinayflix",
+        "packageName": "eu.kanade.tachiyomi.animeextension.fil.pinayflix",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-fil.pinayflix-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.fil.pinayflix.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "2983294777917727508",
+            "name": "PinayFlix",
+            "language": "fil",
+            "homeUrl": "https://pinayflix.ac"
+          }
+        ]
+      },
+      {
         "name": "AnimeIndo",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.animeindo",
         "resources": {
