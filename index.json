@@ -1287,6 +1287,26 @@
         ]
       },
       {
+        "name": "Bokepindohxxx",
+        "packageName": "eu.kanade.tachiyomi.animeextension.id.bokepindohxxx",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-id.bokepindohxxx-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.id.bokepindohxxx.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "6315193237802713897",
+            "name": "BokepIndohXXX",
+            "language": "id",
+            "homeUrl": "https://bokepindoh.xxx"
+          }
+        ]
+      },
+      {
         "name": "BokepKamu",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.bokepkamu",
         "resources": {
