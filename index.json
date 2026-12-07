@@ -147,6 +147,26 @@
         ]
       },
       {
+        "name": "Tukif",
+        "packageName": "eu.kanade.tachiyomi.animeextension.all.tukif",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-all.tukif-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.all.tukif.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "7385291789562022506",
+            "name": "TuKif",
+            "language": "all",
+            "homeUrl": "https://tukif.porn"
+          }
+        ]
+      },
+      {
         "name": "Xnxx",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.xnxx",
         "resources": {
