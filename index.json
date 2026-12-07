@@ -847,6 +847,26 @@
         ]
       },
       {
+        "name": "Filmyfantasy",
+        "packageName": "eu.kanade.tachiyomi.animeextension.hi.filmyfantasy",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/apk/aniyomi-hi.filmyfantasy-v16.1.apk",
+          "iconUrl": "https://raw.githubusercontent.com/stenlysayd/anime-repo/repo/icon/eu.kanade.tachiyomi.animeextension.hi.filmyfantasy.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "1",
+        "versionName": "16.1",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "6559348306035330945",
+            "name": "FilmyFantasy",
+            "language": "hi",
+            "homeUrl": "https://filmyfantasy.com"
+          }
+        ]
+      },
+      {
         "name": "AnimeIndo",
         "packageName": "eu.kanade.tachiyomi.animeextension.id.animeindo",
         "resources": {
